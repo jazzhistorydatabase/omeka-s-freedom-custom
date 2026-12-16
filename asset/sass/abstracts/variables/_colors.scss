@@ -10,7 +10,7 @@ $color__accent-dark: var(--accent-dark);
 $color__success: #4cbb87;
 $color__warning: #ff5c00;
 $color__error: #ee001d;
-$color__bg-body: #fff;
+$color__bg-body: #000;
 
 // Grayscale
 $color__black: #333;
@@ -28,15 +28,15 @@ $color__gray-95: #f3f3f3;
 $color__white: #fff;
 
 //Applications
-$color__headings: $color__black;
-$color__main-text: $color__gray-40;
-$color__secondary-text: $color__gray-46;
-$color__buttons: $color__primary;
-$color__icons: $color__primary;
-$color__link: $color__accent;
-$color__menu-drawer: $color__secondary-dark;
-$color__hr: $color__gray-93;
-$color__light-bg: $color__gray-95;
+$color__headings: $color__white;
+$color__main-text: #e6e6e6;
+$color__secondary-text: #b3b3b3;
+$color__buttons: $color__primary; // #272925 — see base/elements/_buttons.scss for the on-black legibility fix
+$color__icons: $color__white;
+$color__link: $color__white;
+$color__menu-drawer: #272925;
+$color__hr: #3a3a37; // subtle divider on black
+$color__light-bg: #16160f; // faint raised surface on black
 $color__disabled: $color__gray-58;
-$color__placeholder: $color__gray-46;
-$color__field-border: $color__gray-58;
+$color__placeholder: #b3b3b3;
+$color__field-border: #555;

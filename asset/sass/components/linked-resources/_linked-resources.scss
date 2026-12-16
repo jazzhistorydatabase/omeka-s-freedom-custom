@@ -7,7 +7,7 @@
 
     &__expand-collapse-btn {
         background-color: transparent;
-        color: $color__primary;
+        color: $color__link;
         flex-shrink: 0;
         font-size: $font__xs-size;
         font-weight: 600;
@@ -19,7 +19,7 @@
         &:hover,
         &:focus {
             background-color: transparent !important;
-            color: $color__primary !important;
+            color: $color__link !important;
         }
     }
 

@@ -14,7 +14,7 @@
         width: 100%;
 
         @media (min-width: $xl) {
-            border-right: 1px solid #ececec;
+            border-right: 1px solid $color__hr;
             padding-right: 1.6rem;
             width: 25%;
             z-index: auto !important;
@@ -200,8 +200,8 @@
         border-spacing: 0 15px;
 
         thead {
-            background-color: $color__gray-93;
-            color: $color__black;
+            background-color: $color__light-bg;
+            color: $color__headings;
 
             th {
                 padding: 0.75rem;

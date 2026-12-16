@@ -4,6 +4,29 @@ input[type="button"],
 input[type="reset"],
 input[type="submit"] {
     @include primary-button;
+    // $color__buttons (#272925) is nearly invisible on a black page background,
+    // so primary buttons flip to a white fill with dark text here.
+    background-color: $color__white;
+    color: $color__primary;
+
+    &:hover:not(.disabled),
+    &:focus,
+    &:active {
+        background-color: transparent;
+        border: 1px solid $color__white;
+        color: $color__white;
+    }
+
+    &:disabled,
+    &[disabled],
+    &.disabled {
+        background-color: $color__disabled;
+        color: $color__primary;
+    }
+
+    &:visited {
+        color: $color__primary;
+    }
 
     &.btn--secondary {
         @include secondary-button;
@@ -21,14 +44,14 @@ input[type="submit"] {
     &.icon-btn {
         padding: 0;
         background-color: transparent !important;
-        color: $color__buttons;
+        color: $color__icons;
         font-size: 1.7rem;
         line-height: 1;
 
         &:hover,
         &:active,
         &:focus {
-            color: $color__primary-dark;
+            color: $color__gray-80;
         }
 
         &:disabled,
@@ -57,6 +80,7 @@ button.remove-value {
     &:hover,
     &:focus {
         background-color: $color__primary !important;
+        border-color: $color__white;
         color: $color__white;
     }
 }

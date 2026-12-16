@@ -14,7 +14,7 @@
             .slick-prev-icon,
             .slick-next-icon {
                 &::before {
-                    color: $color__white;
+                    color: $color__gray-80;
                 }
             }
         }
@@ -33,7 +33,7 @@
         .slick-next-icon {
             &::before {
                 @include font-awesome;
-                color: $color__buttons;
+                color: $color__icons;
                 font-size: 25px;
                 line-height: 1;
                 transition: color 0.3s ease;

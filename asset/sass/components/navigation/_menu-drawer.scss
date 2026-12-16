@@ -7,7 +7,7 @@
     z-index: 23;
     top: $header-min-height;
     left: 0;
-    background-color: $color__menu-drawer;
+    background-color: $color__secondary;
     overflow-x: hidden;
     transition: all 0.3s ease-out;
     visibility: hidden;
@@ -32,8 +32,9 @@
     }
 
     .navigation-controls {
-        border-bottom: 1px solid $color__gray-60;
-        background-color: $color__gray-93;
+        border-bottom: 1px solid rgba($color__white, 0.15);
+        background-color: $color__secondary;
+        color: $color__white;
         font-size: 1.1rem;
         text-align: left;
 
@@ -54,7 +55,8 @@
                 content: '';
                 background-image: url(../img/chevron-right-thin.svg);
                 background-repeat: no-repeat;
-                filter: brightness(0.4);
+                // Chevron ships as a dark SVG; force white so it's visible on the dark drawer.
+                filter: brightness(0) invert(1);
                 background-position: center;
                 background-size: contain;
                 transition: all 0.1s ease-in;
@@ -95,14 +97,19 @@
     
         a {
             display: block;
-            border-bottom: 1px solid $color__gray-60;
-            color: $color__secondary-contrast;
+            border-bottom: 1px solid rgba($color__white, 0.15);
+            color: $color__white;
             padding: 1rem;
             text-align: left;
             text-decoration: none;
-    
+            font-family: $font__body;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-size: 0.85rem;
+
             &:hover {
                 text-decoration: none;
+                opacity: 0.75;
             }
         }
 
@@ -150,6 +157,8 @@
                 background-position: 50%;
                 background-repeat: no-repeat;
                 background-size: contain;
+                // Chevron ships as a dark SVG; force white so it's visible on the dark drawer.
+                filter: brightness(0) invert(1);
                 height: 26px;
                 position: absolute;
                 right: 1rem;
@@ -164,11 +173,12 @@
     }
 
     .menu-header {
-        border-bottom: 1px solid #999;
+        border-bottom: 1px solid rgba($color__white, 0.2);
 
         a {
             border-bottom: none;
             font-weight: bold;
+            color: $color__white;
         }
     }
 }

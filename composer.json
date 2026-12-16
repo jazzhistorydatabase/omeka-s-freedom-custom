@@ -1,5 +1,6 @@
 {
-    "name": "omeka-s-themes/freedom",
+    "name": "jazzhistorydatabase/soundscape",
+    "description": "A dark, gallery-style Omeka S theme for the Jazz History Database Soundscape collection.",
     "type": "omeka-s-theme",
     "require": {
         "omeka/omeka-s": "*"

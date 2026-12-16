@@ -33,7 +33,7 @@
             position: absolute;
             height: 4px;
             width: 100%;
-            background: $color__primary;
+            background: $color__white;
             border-radius: 9px;
             opacity: 1;
             left: 0;
@@ -112,7 +112,7 @@
                         position: absolute;
                         height: 1px;
                         width: 100%;
-                        background: $color__buttons;
+                        background: $color__white;
                         bottom: 0;
                         left: 0;
                         right: 0;
@@ -142,7 +142,7 @@
                         display: inline-block;
                         font-weight: 600;
                         font-size: .75rem;
-                        color: $color__primary;
+                        color: $color__white;
                     }
                 }
 
@@ -156,10 +156,14 @@
             }
 
             > a { //main menu items links
-                color: $color__buttons;
+                color: $color__white;
                 display: block;
                 text-decoration: none;
                 text-transform: uppercase;
+                font-family: $font__body;
+                letter-spacing: 0.1em;
+                font-size: 0.8125rem;
+                font-weight: 500;
                 padding-top: 0.3rem;
                 padding-bottom: 0.3rem;
                 margin: 30px 15px;
@@ -174,7 +178,7 @@
                     position: absolute;
                     height: 1px;
                     width: 100%;
-                    background: $color__buttons;
+                    background: $color__white;
                     bottom: 0;
                     left: 0;
                     right: 0;
@@ -194,7 +198,7 @@
                 justify-content: center;
                 flex-wrap: wrap;
                 background-color: $color__secondary;
-                box-shadow: inset 0px 3px 0px 0px $color__primary;
+                box-shadow: inset 0px 1px 0px 0px rgba($color__white, 0.12);
                 position: absolute;
                 list-style: none;
                 margin: 0;
@@ -208,6 +212,7 @@
 
                     > a { //Links 1st level mega menu
                         font-weight: 600;
+                        color: $color__white;
                     }
 
                     > ul { //2do level columns
@@ -228,17 +233,18 @@
                 }
 
                 a { //all mega menu links
-                    color: $color__secondary-contrast;
+                    color: $color__white;
                     text-transform: none;
                     text-decoration: none;
                     font-size: 0.94rem;
-                    transition: color 0.5s ease;
+                    transition: color 0.5s ease, opacity 0.2s ease;
 
                     &:hover {
-                        color: $color__secondary-contrast;
+                        color: $color__white;
+                        opacity: 0.75;
                         text-decoration: underline;
                     }
-                    
+
                 }
 
             }

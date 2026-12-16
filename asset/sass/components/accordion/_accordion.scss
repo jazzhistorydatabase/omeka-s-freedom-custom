@@ -1,6 +1,6 @@
 .accordion {
     &__container {
-        background-color: $color__white;
+        background-color: $color__light-bg;
         border: 1px solid $color__hr;
         margin-bottom: 1rem;
     }
@@ -12,7 +12,7 @@
     &__trigger {
         background: none;
         border-bottom: 1px solid $color__hr;
-        color: $color__black;
+        color: $color__headings;
         font-size: 1.125rem;
         outline: none;
         padding: 15px 60px 15px 15px;
@@ -24,7 +24,7 @@
 
         &::before {
             content: "";
-            background-color: $color__primary;
+            background-color: $color__accent;
             height: 100%;
             left: 0;
             position: absolute;
@@ -35,8 +35,8 @@
         &:hover,
         &:active,
         &:focus {
-            background-color: $color__light-bg !important;
-            color: $color__black !important;
+            background-color: rgba($color__white, 0.06) !important;
+            color: $color__headings !important;
         }
     }
 

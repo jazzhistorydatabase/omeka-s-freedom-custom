@@ -1,11 +1,12 @@
 .main-header {
-    background-color: $color__white;
+    background-color: $color__secondary;
+    color: $color__white;
     position: fixed;
     width: 100%;
     top: 0;
     left: 0;
     z-index: 1040;
-    box-shadow: 0px 4px 6px 2px rgba(0,0,0,0.11);
+    box-shadow: 0px 4px 6px 2px rgba(0,0,0,0.35);
     transition: top 0.3s ease-out;
 
     &__top-bar {
@@ -25,6 +26,16 @@
         font-size: 0.6875rem;
         padding-right: 10px;
         text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: $color__white;
+        opacity: 0.75;
+        transition: opacity 0.2s;
+
+        &:hover,
+        &:focus {
+            color: $color__white;
+            opacity: 1;
+        }
     }
 
     &__search-form {
@@ -33,7 +44,7 @@
             display: flex;
 
             @media (min-width: $lg) {
-                width: 265px;
+                width: 240px;
             }
         }
 
@@ -42,11 +53,22 @@
             margin-bottom: 0;
             margin-right: -46px;
             width: 100%;
+            background-color: transparent;
+            border: 1px solid rgba($color__white, 0.35);
+            color: $color__white;
+
+            &::placeholder {
+                color: rgba($color__white, 0.55);
+            }
+
+            &:focus {
+                border-color: $color__white;
+            }
         }
 
         button {
             background: none;
-            color: $color__placeholder;
+            color: rgba($color__white, 0.75);
             padding: 10px 15px;
             font-size: 0; /* hide text */
             position: relative;
@@ -60,20 +82,22 @@
             &:hover,
             &:focus {
                 background: none;
-                color: $color__main-text;
+                color: $color__white;
             }
         }
     }
 
     hr {
-        background-color: $color__gray-80;
+        background-color: rgba($color__white, 0.12);
         margin-bottom: 0;
     }
 
     &__main-bar {
         display: flex;
-        justify-content: space-between;
+        justify-content: flex-start;
         align-items: center;
+        flex-wrap: wrap;
+        gap: 10px 40px;
 
         @media (min-width: $lg) {
             .main-header--center & {
@@ -87,10 +111,10 @@
     &__site-title {
         flex-shrink: 0;
         margin-bottom: 0;
-        max-width: 50%;
+        max-width: 70%;
 
         @media (min-width: $lg) {
-            max-width: 30%;
+            max-width: 40%;
 
             .main-header--center & {
                 max-width: none;
@@ -99,11 +123,20 @@
 
         a {
             display: block;
-            font-family: $font__headings;
-            font-size: $font__h2-sm-size; //40px
-            font-weight: 500;
+            font-family: $font__display;
+            font-size: 1.5rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
             line-height: $font__headings-line-height;
             text-decoration: none;
+            text-transform: uppercase;
+            color: $color__white;
+
+            &:hover,
+            &:focus {
+                color: $color__white;
+                opacity: 0.85;
+            }
         }
 
         img {
@@ -114,7 +147,7 @@
                 max-height: 60px;
             }
         }
-        
+
     }
 
 }

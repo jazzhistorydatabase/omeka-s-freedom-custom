@@ -1,0 +1,48 @@
+<?php
+$escHtml = $this->plugin('escapeHtml');
+
+$heroIcon  = $this->themeSetting('hero_icon');
+$heroTitle = $this->themeSetting('hero_title');
+$heroDates = $this->themeSetting('hero_dates');
+$heroQuotesRaw = $this->themeSetting('hero_quotes');
+
+$heroQuotes = [];
+if ($heroQuotesRaw) {
+	foreach (preg_split('/\r\n|\r|\n/', $heroQuotesRaw) as $line) {
+		$line = trim($line);
+		if ($line !== '') {
+			$heroQuotes[] = $line;
+		}
+	}
+}
+
+$hasContent = $heroIcon || $heroTitle || $heroDates || $heroQuotes;
+?>
+
+<?php if ($hasContent): ?>
+<section class="hero container">
+
+	<?php if ($heroIcon): ?>
+		<img class="hero__icon" src="<?php echo $this->themeSettingAssetUrl('hero_icon'); ?>" alt="" />
+	<?php endif; ?>
+
+	<?php if ($heroTitle): ?>
+		<h1 class="hero__title"><?php echo $escHtml($heroTitle); ?></h1>
+	<?php endif; ?>
+
+	<?php if ($heroDates): ?>
+		<p class="hero__dates"><?php echo $escHtml($heroDates); ?></p>
+	<?php endif; ?>
+
+	<?php if ($heroQuotes): ?>
+		<div class="hero__quotes">
+			<?php foreach ($heroQuotes as $quote): ?>
+				<blockquote class="hero__quote">
+					<p><?php echo $escHtml($quote); ?></p>
+				</blockquote>
+			<?php endforeach; ?>
+		</div>
+	<?php endif; ?>
+
+</section>
+<?php endif; ?>
